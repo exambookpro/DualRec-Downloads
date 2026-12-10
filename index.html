@@ -40,11 +40,17 @@
     h1{font-size:clamp(32px,6vw,54px);line-height:1.1;margin:12px 0}header p{color:var(--muted);max-width:650px;margin:18px auto 28px}.btn{display:inline-block;background:var(--green);color:#062018;text-decoration:none;font-weight:800;padding:14px 24px;border-radius:12px;margin:6px}.btn.secondary{background:#1b2a41;color:var(--white);border:1px solid var(--line)}
     .note{color:var(--muted);font-size:13px;margin-top:12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:22px 0 54px}.card{background:linear-gradient(180deg,#142239,#101a2b);border:1px solid var(--line);border-radius:16px;padding:22px}.card h2,.section h2{margin-top:0}.card p,.muted{color:var(--muted)}.section{padding:28px 0;border-top:1px solid #ffffff18}.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.spec{padding:14px;border:1px solid var(--line);border-radius:12px;color:var(--muted)}.spec strong{display:block;color:var(--white)}.faq-list{display:grid;gap:12px;margin:18px 0 36px}.faq-list details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}.faq-list summary{font-weight:700;cursor:pointer}.faq-list p{color:var(--muted);margin:12px 0 0}footer{border-top:1px solid #ffffff18;padding:26px 0 40px;color:var(--muted);font-size:14px}
     @media(max-width:560px){.nav{align-items:flex-start;gap:10px;flex-direction:column}.nav a{margin:0 14px 0 0}header{padding:54px 0 40px}}
+
+    .screenshot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:22px 0 12px}
+    .shot{margin:0;background:linear-gradient(180deg,#142239,#101a2b);border:1px solid var(--line);border-radius:16px;padding:12px;overflow:hidden}
+    .shot a{display:block;background:#fff;border-radius:10px;overflow:hidden}
+    .shot img{display:block;width:100%;height:auto;max-height:620px;object-fit:contain}
+    .shot figcaption{padding:12px 4px 2px;color:var(--muted);font-size:14px;text-align:center}
   </style>
 </head>
 <body>
   <div class="wrap">
-    <nav class="nav" aria-label="Main navigation"><div class="brand">BIHARI<span>x</span>FIRE</div><div><a href="#features">Features</a><a href="#details">App details</a><a href="#faq">FAQ</a><a href="https://exambookpro.github.io/DualRec-Privacy-Policy/">Privacy</a><a href="mailto:eng.acrgp@gmail.com">Support</a></div></nav>
+    <nav class="nav" aria-label="Main navigation"><div class="brand">BIHARI<span>x</span>FIRE</div><div><a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="#details">App details</a><a href="#faq">FAQ</a><a href="https://exambookpro.github.io/DualRec-Privacy-Policy/">Privacy</a><a href="mailto:eng.acrgp@gmail.com">Support</a></div></nav>
     <header>
       <div class="eyebrow">Official Android app</div>
       <div class="logo" aria-hidden="true">DR</div>
@@ -67,6 +73,31 @@
     </section>
 
 
+
+    <section id="screenshots" class="section">
+      <h2>DualRec app screenshots</h2>
+      <p class="muted">A look at the recording modes, video quality presets, audio controls and facecam options available in DualRec. Tap any screenshot to view it larger.</p>
+      <div class="screenshot-grid">
+        <figure class="shot">
+          <a href="screenshots/screenshot-01.webp" target="_blank" rel="noopener">
+            <img src="screenshots/screenshot-01.webp" alt="DualRec screen recorder status, recording modes and gaming quality presets" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Recording status, modes and gaming presets</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="screenshots/screenshot-02.webp" target="_blank" rel="noopener">
+            <img src="screenshots/screenshot-02.webp" alt="DualRec video resolution, frame rate and bitrate settings" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Resolution, frame rate and bitrate settings</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="screenshots/screenshot-03.webp" target="_blank" rel="noopener">
+            <img src="screenshots/screenshot-03.webp" alt="DualRec audio source, microphone volume, noise reduction, facecam and save folder settings" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Audio, microphone, facecam and saved recordings</figcaption>
+        </figure>
+      </div>
+    </section>
     <section class="section" lang="hi">
       <h2>DualRec Android Screen Recorder — हिंदी में</h2>
       <p class="muted">DualRec, BIHARIxFIRE का Android screen recorder app है। इससे आप फोन की स्क्रीन रिकॉर्ड कर सकते हैं, microphone और supported devices पर internal audio इस्तेमाल कर सकते हैं, facecam overlay जोड़ सकते हैं और recording को pause या resume कर सकते हैं।</p>
