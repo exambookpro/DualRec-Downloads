@@ -38,7 +38,7 @@
     a{color:var(--blue)}.wrap{width:min(960px,92%);margin:auto}.nav{padding:22px 0;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff18}.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--green)}.nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-size:14px}
     header{padding:76px 0 56px;text-align:center}.eyebrow{color:var(--green);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}.logo{width:76px;height:76px;border-radius:22px;margin:20px auto;background:linear-gradient(135deg,#9bd6ff,#2765c8);display:grid;place-items:center;color:#071326;font-size:29px;font-weight:900;box-shadow:0 12px 40px #2673d655}
     h1{font-size:clamp(32px,6vw,54px);line-height:1.1;margin:12px 0}header p{color:var(--muted);max-width:650px;margin:18px auto 28px}.btn{display:inline-block;background:var(--green);color:#062018;text-decoration:none;font-weight:800;padding:14px 24px;border-radius:12px;margin:6px}.btn.secondary{background:#1b2a41;color:var(--white);border:1px solid var(--line)}
-    .note{color:var(--muted);font-size:13px;margin-top:12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:22px 0 54px}.card{background:linear-gradient(180deg,#142239,#101a2b);border:1px solid var(--line);border-radius:16px;padding:22px}.card h2,.section h2{margin-top:0}.card p,.muted{color:var(--muted)}.section{padding:28px 0;border-top:1px solid #ffffff18}.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.spec{padding:14px;border:1px solid var(--line);border-radius:12px;color:var(--muted)}.spec strong{display:block;color:var(--white)}footer{border-top:1px solid #ffffff18;padding:26px 0 40px;color:var(--muted);font-size:14px}
+    .note{color:var(--muted);font-size:13px;margin-top:12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:22px 0 54px}.card{background:linear-gradient(180deg,#142239,#101a2b);border:1px solid var(--line);border-radius:16px;padding:22px}.card h2,.section h2{margin-top:0}.card p,.muted{color:var(--muted)}.section{padding:28px 0;border-top:1px solid #ffffff18}.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.spec{padding:14px;border:1px solid var(--line);border-radius:12px;color:var(--muted)}.spec strong{display:block;color:var(--white)}.faq-list{display:grid;gap:12px;margin:18px 0 36px}.faq-list details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}.faq-list summary{font-weight:700;cursor:pointer}.faq-list p{color:var(--muted);margin:12px 0 0}footer{border-top:1px solid #ffffff18;padding:26px 0 40px;color:var(--muted);font-size:14px}
     @media(max-width:560px){.nav{align-items:flex-start;gap:10px;flex-direction:column}.nav a{margin:0 14px 0 0}header{padding:54px 0 40px}}
   </style>
 </head>
@@ -63,6 +63,19 @@
         <article class="card"><h2>Pause & resume</h2><p>Control a recording session without needing to start a new recording.</p></article>
         <article class="card"><h2>Local recordings</h2><p>Access recordings saved locally on your device.</p></article>
         <article class="card"><h2>Device-aware quality</h2><p>Available resolution and frame rate depend on hardware, Android version, and encoder support.</p></article>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <h2>Frequently asked questions</h2>
+      <div class="faq-list">
+        <details><summary>Is DualRec free to download?</summary><p>Yes. DualRec version 1.0.0 is offered as a free Android APK download from the official BIHARIxFIRE GitHub release page.</p></details>
+        <details><summary>Does DualRec support 4K and 120 FPS recording?</summary><p>Recording resolution and frame rate depend on your phone's hardware, Android version, screen-capture limits, and available video encoders. 4K or 120 FPS is not guaranteed on every device.</p></details>
+        <details><summary>Can DualRec record internal audio?</summary><p>DualRec can capture internal device audio on Android versions and devices that support Android's playback-capture requirements. Availability may vary by app and device.</p></details>
+        <details><summary>Can I record microphone and internal audio together?</summary><p>DualRec provides microphone and internal-audio recording controls. Actual internal-audio capture depends on Android and device support.</p></details>
+        <details><summary>Does DualRec include a facecam overlay?</summary><p>Yes. DualRec includes a front-camera facecam overlay when the required camera permission and device camera are available.</p></details>
+        <details><summary>Where are my recordings saved?</summary><p>Recordings are saved locally on your Android device and can be accessed from the in-app recording gallery.</p></details>
+        <details><summary>Where should I download DualRec updates?</summary><p>Use only the official <a href="https://github.com/exambookpro/DualRec-Downloads/releases">BIHARIxFIRE GitHub Releases page</a> for DualRec APK updates.</p></details>
       </div>
     </section>
     <section id="details" class="section">
