@@ -1,44 +1,55 @@
-# DualRec: 4K Screen Recorder
+# DualRec: 4K Screen Recorder for Android
 
-**Official Android APK Download**
+**Official APK download by BIHARIxFIRE**
 
-DualRec is an Android screen recording application by **BIHARIxFIRE**.
+DualRec is an Android screen recorder with microphone recording, internal audio capture on supported devices, facecam overlay, pause/resume controls, and a local recording gallery.
 
-## Download
+## Download DualRec APK
 
-[**Download DualRec v1.0.0 APK**](https://github.com/exambookpro/DualRec-Downloads/releases/download/v1.0.0/app-release.apk)
+**[Download DualRec v1.0.0 APK](https://github.com/exambookpro/DualRec-Downloads/releases/download/v1.0.0/app-release.apk)**
+
+[View all GitHub releases](https://github.com/exambookpro/DualRec-Downloads/releases)
 
 ## Features
 
-- Screen recording
-- Internal audio recording (supported devices)
-- Microphone recording
-- Facecam overlay
-- Pause and resume recording
+- Android screen recording
+- Microphone audio recording
+- Internal audio recording on supported Android versions and devices
+- Front-camera facecam overlay
+- Pause and resume controls
 - Local recording gallery
-- Recording quality depends on device hardware and Android support.
+- Device-dependent resolution, frame-rate, and encoder support
 
-## Installation
+> Important: The app name does not guarantee 4K or 120 FPS on every phone. Actual recording quality depends on the device hardware, Android version, capture pipeline, and supported encoders.
 
-1. Download the APK file.
-2. Open the downloaded APK.
-3. Allow installation from this source if Android asks.
+## Install
+
+1. Download the APK from the official GitHub release link above.
+2. Open the downloaded APK on your Android phone.
+3. If Android asks, allow installation from that source.
 4. Install and open DualRec.
 
-## App Information
+Only install APK updates from the official BIHARIxFIRE release page.
 
-- **App Name:** DualRec: 4K Screen Recorder
-- **Developer:** BIHARIxFIRE
-- **Package:** `com.biharixfire.dualrec`
-- **Version:** 1.0.0
-- **Platform:** Android
+## App details
 
-## Privacy Policy
+| Field | Value |
+|---|---|
+| App name | DualRec: 4K Screen Recorder |
+| Developer | BIHARIxFIRE |
+| Package ID | `com.biharixfire.dualrec` |
+| Version | 1.0.0 |
+| Platform | Android |
+| Price | Free download |
 
-[Read DualRec Privacy Policy](https://exambookpro.github.io/DualRec-Privacy-Policy/)
+## Privacy and support
 
-## Support
+- [Read the DualRec Privacy Policy](https://exambookpro.github.io/DualRec-Privacy-Policy/)
+- Support: [eng.acrgp@gmail.com](mailto:eng.acrgp@gmail.com)
 
-For support, contact: eng.acrgp@gmail.com
+## Official website
 
-© BIHARIxFIRE. All rights reserved.
+The project website is intended to be published at:
+https://exambookpro.github.io/DualRec-Downloads/
+
+© 2026 BIHARIxFIRE. All rights reserved.
