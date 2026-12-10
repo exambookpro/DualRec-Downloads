@@ -49,7 +49,7 @@ Only install APK updates from the official BIHARIxFIRE release page.
 
 ## Official website
 
-The project website is intended to be published at:
-https://exambookpro.github.io/DualRec-Downloads/
+The official website is live:
+[https://exambookpro.github.io/DualRec-Downloads/](https://exambookpro.github.io/DualRec-Downloads/)
 
 © 2026 BIHARIxFIRE. All rights reserved.
